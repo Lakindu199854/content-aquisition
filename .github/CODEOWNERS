@@ -1,0 +1,13 @@
+.github                 @sk_labz
+.yarn                   @sk_labz
+.eslintrc.cjs           @sk_labz
+.tool-versions          @sk_labz
+.yarnrc.yml             @sk_labz
+next.config.mjs         @sk_labz
+package.json            @sk_labz
+postcss.config.cjs      @sk_labz
+prettier.config.mjs     @sk_labz
+tailwind.config.js      @sk_labz
+tsconfig.json           @sk_labz
+vercel.json             @sk_labz
+CONTRIBUTING.md         @sk_labz
