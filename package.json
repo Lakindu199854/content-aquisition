@@ -6,16 +6,18 @@
   "engines": {
     "node": "20.x"
   },
-  "scripts": {
+   "scripts": {
     "dev": "next dev --turbo",
     "build": "next build",
     "build:dev": "next build",
     "start": "next start",
     "lint": "next lint",
-    "codegen:sdk": "sht-openapi-web-sdk-generator local --config='./backend-api.openapi.json' && yarn format:codegen",
+    "codegen:sdk": "sht-openapi-web-sdk-generator local --config=./backend-api.openapi.json && yarn format:codegen",
     "format:codegen": "prettier --ignore-unknown --no-error-on-unmatched-pattern --write src/lib/services/backend-api/**/*",
     "format:prettier": "prettier --ignore-unknown --no-error-on-unmatched-pattern --write '**/*'",
-    "ci:format:prettier": "prettier --ignore-unknown --no-error-on-unmatched-pattern --check '**/*'"
+    "ci:format:prettier": "prettier --ignore-unknown --no-error-on-unmatched-pattern --check '**/*'",
+    "fetch-openapi": "curl -L -o backend-api.openapi.json http://localhost:8000/api/openapi",
+    "sync-api": "yarn fetch-openapi && yarn codegen:sdk"
   },
   "resolutions": {
     "@types/react": "npm:types-react@19.0.0-rc.1",

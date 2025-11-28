@@ -6,8 +6,7 @@ import { withDeploymentId } from './helpers';
 
 function prepareRequest() {
   return createMiddleware((next) => (request) => {
-    var token = globalThis.window?.localStorage.getItem('Bearer');
-    token = '4932f9c2d44cbd6cc09e83a47019329ba7b55ff899dda3d8064003365037a3d3504c8e1665b0a057';
+    const token = globalThis.window?.localStorage.getItem('Bearer');
     if (token) {
       request.headers.set('Authorization', `Bearer ${token}`);
     }
